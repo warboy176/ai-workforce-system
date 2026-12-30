@@ -1,0 +1,22 @@
+{
+  "hook": "An AI CEO that hires its own AI employees. Sure. Comment a word, get the guide. Free, apparently.",
+  "lines": [
+    "I rebuilt it. Actually free. No comment required.",
+    "Five roles: sales, research, coding, content, support.",
+    "Each agent gets a role, instructions, and a tool allow-list. Nothing extra.",
+    "Every agent gets tested on real tools before it deploys.",
+    "Fails a test, it gets revised and retested. Automatically.",
+    "No API key. No internet. No Machine God hiding behind a signup form.",
+    "Five self-tests, five roles, all green, zero dollars.",
+    "Witness me."
+  ],
+  "cta": "Free code: github.com/warboy176/ai-workforce-system",
+  "title": "The AI Workforce Pitch, Rebuilt for Free",
+  "hook_text": "An AI CEO that hires AI employees -- rebuilt, free, no guide to unlock",
+  "caption": "An Instagram post pitched an AI CEO that builds its own workforce of specialized agents, locked behind a comment-to-unlock guide. I rebuilt the actual mechanism in open Python: role matching, approved tools, automated testing, and revise-and-retest on failure. Zero API keys needed. Full code: https://github.com/warboy176/ai-workforce-system",
+  "hashtags": ["#ai", "#aiagents", "#opensource", "#python", "#automation", "#buildinpublic", "#warboy", "#Shorts", "#witnessme", "#aiworkforce"],
+  "tags": ["ai agents", "open source", "python automation", "ai workforce", "no code ai"],
+  "mirror_match": "no api key. no internet. no machine god hiding behind a signup form.",
+  "banner_prompt": "A desolate chrome wasteland workshop at dusk, five mechanical worker drones of varying specialized forms standing in a row on a cracked salt flat, each drone built from scavenged scrap metal with a glowing core, dramatic low-angle lighting, dust and sparks in the air, post-apocalyptic industrial aesthetic, cinematic wide shot, no text, no logos",
+  "pages": false
+}
